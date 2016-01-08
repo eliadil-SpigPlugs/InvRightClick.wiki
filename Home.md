@@ -4,11 +4,9 @@
 This Wiki serves as a start point to get any information about InvRightClick plugin.
 
 
-### Table of content
+### Links
 * Spigot Resource post
-* Spigot Discussion  
-
+* Spigot Discussion
 * Wiki for players
 * Wiki for administrators
-
 * Bug reporting

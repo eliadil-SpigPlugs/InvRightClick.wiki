@@ -10,4 +10,4 @@ Administrators should head to **Wiki for administrators**.
 ### Links
 * Spigot Resource post
 * Spigot Discussion
-* Bug reporting
+* Issue tracking

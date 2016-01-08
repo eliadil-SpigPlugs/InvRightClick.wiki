@@ -10,4 +10,4 @@ This Wiki serves as a start point to get any information about InvRightClick plu
 ### Links
 * Spigot Resource post
 * Spigot Discussion
-* Issue tracking
+* [Issue tracking](https://github.com/eliadil-SpigPlugs/InvRightClick/issues)
